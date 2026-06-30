@@ -1,0 +1,17 @@
+# Compilation outputs
+bin/
+target/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE configuration files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+
+# Local logs
+*.log
